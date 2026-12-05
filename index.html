@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff5f8" />
+  <title data-i18n="pageTitle">Sabrina Miranda (@miranda_saa2) · Privado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <!-- Efeito sutil de neve natalina -->
+    <div class="snow-layer" aria-hidden="true">
+      <span>❄</span><span>✦</span><span>❄</span><span>✦</span><span>❄</span><span>✦</span><span>❄</span>
+    </div>
+
+    <!-- Top App Bar -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <span class="brand-dot"></span>
+        <span class="top-handle">@miranda_saa2</span>
+        <svg class="verified-icon" viewBox="0 0 24 24" aria-label="Verificado">
+          <path fill="#00AFF0" d="M12 2l2.39 1.98 3.06-.22.97 2.91 2.66 1.56-.56 3.01 1.48 2.7-1.95 2.38.19 3.06-2.92.95-1.58 2.65-3.01-.58-2.71 1.46-2.37-1.97-3.06.2-.96-2.92-2.66-1.57.57-3.01L2 12l1.98-2.39-.22-3.06 2.91-.97L8.23 2.9l3.01.56L12 2zm-1.1 13.4l5.3-5.3-1.4-1.4-3.9 3.88-1.8-1.78-1.4 1.4 3.2 3.2z"/>
+        </svg>
+      </div>
+      <div class="top-bar-right">
+        <span class="live-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="onlineNow">Online</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Hero Banner com Foto de Referência -->
+    <section class="hero-section">
+      <div class="hero-cover-wrap">
+        <img
+          src="./assets/hero-sabrina.jpg"
+          alt="Sabrina Miranda"
+          class="hero-cover-img"
+        />
+        <div class="hero-cover-gradient"></div>
+        <div class="hero-top-badges">
+          <span class="media-summary-badge" data-i18n="heroBadge">🔥 598 mídias sem censura</span>
+        </div>
+      </div>
+
+      <!-- Avatar + Botão Rápido -->
+      <div class="profile-header-row">
+        <div class="avatar-ring">
+          <img
+            src="./assets/hero-sabrina.jpg"
+            alt="Avatar Sabrina Miranda"
+            class="avatar-img"
+          />
+          <span class="avatar-online-dot" title="Online"></span>
+        </div>
+        <div class="profile-quick-actions">
+          <a href="#planos" class="btn-outline-pill" data-i18n="seePlansBtn">Ver planos</a>
+          <a href="#" data-bot-link="header" class="btn-primary-pill" data-i18n="joinVipBtn">
+            Entrar no VIP
+          </a>
+        </div>
+      </div>
+
+      <!-- Nome, Handle e Bio Natural -->
+      <div class="profile-identity">
+        <div class="name-row">
+          <h1>Sabrina Miranda</h1>
+          <svg class="verified-icon verified-lg" viewBox="0 0 24 24" aria-label="Verificado">
+            <path fill="#00AFF0" d="M12 2l2.39 1.98 3.06-.22.97 2.91 2.66 1.56-.56 3.01 1.48 2.7-1.95 2.38.19 3.06-2.92.95-1.58 2.65-3.01-.58-2.71 1.46-2.37-1.97-3.06.2-.96-2.92-2.66-1.57.57-3.01L2 12l1.98-2.39-.22-3.06 2.91-.97L8.23 2.9l3.01.56L12 2zm-1.1 13.4l5.3-5.3-1.4-1.4-3.9 3.88-1.8-1.78-1.4 1.4 3.2 3.2z"/>
+          </svg>
+        </div>
+        <p class="handle-sub" data-i18n="handleSub">@miranda_saa2 · São Paulo 🇧🇷🇨🇴 · Responde em até 3 min</p>
+
+        <p class="profile-bio" data-i18n="profileBio">
+          Oi amor… aqui é o meu cantinho sem filtro 🙈 Tudo o que eu não consigo postar no Instagram eu solto aqui — vídeos completos no quarto depois que volto da noite, sem corte e sem frescura.
+        </p>
+
+        <!-- Stats Bar -->
+        <div class="stats-grid" aria-label="Estatísticas do perfil">
+          <div class="stat-item">
+            <strong>248</strong>
+            <span data-i18n="statPosts">Posts</span>
+          </div>
+          <div class="stat-item">
+            <strong>412</strong>
+            <span data-i18n="statPhotos">Fotos</span>
+          </div>
+          <div class="stat-item">
+            <strong>186</strong>
+            <span data-i18n="statVideos">Vídeos</span>
+          </div>
+          <div class="stat-item">
+            <strong>1.842</strong>
+            <span data-i18n="statSubs">Assinantes</span>
+          </div>
+          <div class="stat-item">
+            <strong>38,4K</strong>
+            <span data-i18n="statLikes">Curtidas</span>
+          </div>
+        </div>
+
+        <!-- Selos de Confiança -->
+        <div class="trust-row">
+          <span class="trust-chip" data-i18n="trust1">⚡ Liberação na hora</span>
+          <span class="trust-chip" data-i18n="trust2">🔒 Fatura discreta</span>
+          <span class="trust-chip" data-i18n="trust3">🎬 Vídeos completos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Assinatura / 3 Planos -->
+    <section id="planos" class="plans-section">
+      <div class="urgency-banner">
+        <span data-i18n="urgencyText">🔥 Condição de boas-vindas ativa por</span>
+        <strong id="countdown-timer">14:59</strong>
+      </div>
+
+      <div class="section-heading">
+        <h2 data-i18n="plansHeading">Escolha seu acesso VIP</h2>
+        <p data-i18n="plansSub">Você recebe o link do grupo privado segundos após confirmar</p>
+      </div>
+
+      <div class="plans-list">
+        <!-- Plano 1: Vitalício em destaque no topo -->
+        <a href="#" data-bot-link="vitalicio" class="plan-card plan-featured">
+          <div class="plan-badge-top" data-i18n="plan1Badge">👑 MAIS ESCOLHIDO · ECONOMIZE 65%</div>
+          <div class="plan-main-row">
+            <div class="plan-info">
+              <h3 data-i18n="plan1Title">VIP Vitalício + Pack Secreto</h3>
+              <p data-i18n="plan1Desc">Acesso para sempre · 598 mídias e tudo que eu postar depois</p>
+            </div>
+            <div class="plan-price">
+              <span class="old-price" data-price="vitalicio_old">R$ 59,90</span>
+              <strong data-price="vitalicio">R$ 27,98</strong>
+              <small data-i18n="plan1Period">pagamento único</small>
+            </div>
+          </div>
+          <div class="plan-cta-bar">
+            <span data-i18n="plan1Cta">🔓 Liberar acesso vitalício agora</span>
+            <span>→</span>
+          </div>
+        </a>
+
+        <!-- Plano 2: Mensal -->
+        <a href="#" data-bot-link="mensal" class="plan-card">
+          <div class="plan-main-row">
+            <div class="plan-info">
+              <div class="plan-title-inline">
+                <h3 data-i18n="plan2Title">Mensal VIP (30 dias)</h3>
+                <span class="tag-popular" data-i18n="plan2Tag">Popular</span>
+              </div>
+              <p data-i18n="plan2Desc">Tudo liberado + vídeos novos toda semana</p>
+            </div>
+            <div class="plan-price">
+              <strong data-price="mensal">R$ 14,97</strong>
+              <small data-i18n="plan2Period">/ 30 dias</small>
+            </div>
+          </div>
+        </a>
+
+        <!-- Plano 3: Semanal -->
+        <a href="#" data-bot-link="semanal" class="plan-card">
+          <div class="plan-main-row">
+            <div class="plan-info">
+              <h3 data-i18n="plan3Title">Teste VIP (7 Dias)</h3>
+              <p data-i18n="plan3Desc">Pra entrar hoje, me conhecer de perto e ver se gosta</p>
+            </div>
+            <div class="plan-price">
+              <strong data-price="semanal">R$ 5,97</strong>
+              <small data-i18n="plan3Period">/ 7 dias</small>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Abas do Feed -->
+    <section class="feed-section">
+      <div class="feed-tabs" role="tablist">
+        <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">
+          <em data-i18n="tabPosts">Postagens</em> <span>248</span>
+        </button>
+        <button class="tab-btn" data-filter="video" role="tab" aria-selected="false">
+          <em data-i18n="tabVideos">Vídeos</em> <span>186</span>
+        </button>
+        <button class="tab-btn" data-filter="photo" role="tab" aria-selected="false">
+          <em data-i18n="tabPhotos">Fotos</em> <span>412</span>
+        </button>
+      </div>
+
+      <div class="feed-list" id="feed-list">
+        <!-- Post 1 -->
+        <article class="post-card" data-type="video">
+          <div class="post-header">
+            <div class="post-author">
+              <img src="./assets/hero-sabrina.jpg" alt="Sabrina" class="post-avatar" />
+              <div>
+                <div class="post-name-row">
+                  <strong>Sabrina Miranda</strong>
+                  <svg class="verified-icon verified-sm" viewBox="0 0 24 24"><path fill="#00AFF0" d="M12 2l2.39 1.98 3.06-.22.97 2.91 2.66 1.56-.56 3.01 1.48 2.7-1.95 2.38.19 3.06-2.92.95-1.58 2.65-3.01-.58-2.71 1.46-2.37-1.97-3.06.2-.96-2.92-2.66-1.57.57-3.01L2 12l1.98-2.39-.22-3.06 2.91-.97L8.23 2.9l3.01.56L12 2zm-1.1 13.4l5.3-5.3-1.4-1.4-3.9 3.88-1.8-1.78-1.4 1.4 3.2 3.2z"/></svg>
+                </div>
+                <span class="post-time" data-i18n="post1Time">há 42 min · Só para assinantes</span>
+              </div>
+            </div>
+            <span class="post-badge-new" data-i18n="badgeNew">NOVO</span>
+          </div>
+
+          <p class="post-caption" data-i18n="post1Caption">
+            Cheguei da balada às 4h da manhã e não consegui dormir… deixei o celular apoiado no espelho e gravei 14 minutos inteiros sem cortar nada 🙈🔥
+          </p>
+
+          <button class="locked-media" type="button" data-open-modal-key="modalTitle1">
+            <img src="./assets/hero-sabrina.jpg" alt="Prévia bloqueada" class="blurred-preview preview-1" />
+            <div class="locked-overlay">
+              <div class="lock-circle">🔒</div>
+              <span class="locked-meta" data-i18n="post1Meta">🎬 Vídeo completo · 14:22 min</span>
+              <span class="locked-cta" data-i18n="unlockTap">Toque para desbloquear</span>
+            </div>
+          </button>
+
+          <div class="post-footer">
+            <span>❤️ 1.284</span>
+            <span data-i18n="post1Comments">💬 96 comentários</span>
+            <span class="footer-lock">🔒 VIP</span>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post-card" data-type="photo">
+          <div class="post-header">
+            <div class="post-author">
+              <img src="./assets/hero-sabrina.jpg" alt="Sabrina" class="post-avatar" />
+              <div>
+                <div class="post-name-row">
+                  <strong>Sabrina Miranda</strong>
+                  <svg class="verified-icon verified-sm" viewBox="0 0 24 24"><path fill="#00AFF0" d="M12 2l2.39 1.98 3.06-.22.97 2.91 2.66 1.56-.56 3.01 1.48 2.7-1.95 2.38.19 3.06-2.92.95-1.58 2.65-3.01-.58-2.71 1.46-2.37-1.97-3.06.2-.96-2.92-2.66-1.57.57-3.01L2 12l1.98-2.39-.22-3.06 2.91-.97L8.23 2.9l3.01.56L12 2zm-1.1 13.4l5.3-5.3-1.4-1.4-3.9 3.88-1.8-1.78-1.4 1.4 3.2 3.2z"/></svg>
+                </div>
+                <span class="post-time" data-i18n="post2Time">Ontem às 23:18 · Ensaio fita vermelha</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="post-caption" data-i18n="post2Caption">
+            Vocês ficaram pedindo pra ver a versão sem a fita vermelha… soltei as 18 fotos completas aqui dentro 👀💋
+          </p>
+
+          <button class="locked-media" type="button" data-open-modal-key="modalTitle2">
+            <img src="./assets/hero-sabrina.jpg" alt="Prévia bloqueada" class="blurred-preview preview-2" />
+            <div class="locked-overlay">
+              <div class="lock-circle">🔒</div>
+              <span class="locked-meta" data-i18n="post2Meta">📸 18 fotos sem censura</span>
+              <span class="locked-cta" data-i18n="unlockTap">Toque para desbloquear</span>
+            </div>
+          </button>
+
+          <div class="post-footer">
+            <span>❤️ 2.410</span>
+            <span data-i18n="post2Comments">💬 184 comentários</span>
+            <span class="footer-lock">🔒 VIP</span>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="post-card" data-type="video">
+          <div class="post-header">
+            <div class="post-author">
+              <img src="./assets/hero-sabrina.jpg" alt="Sabrina" class="post-avatar" />
+              <div>
+                <div class="post-name-row">
+                  <strong>Sabrina Miranda</strong>
+                  <svg class="verified-icon verified-sm" viewBox="0 0 24 24"><path fill="#00AFF0" d="M12 2l2.39 1.98 3.06-.22.97 2.91 2.66 1.56-.56 3.01 1.48 2.7-1.95 2.38.19 3.06-2.92.95-1.58 2.65-3.01-.58-2.71 1.46-2.37-1.97-3.06.2-.96-2.92-2.66-1.57.57-3.01L2 12l1.98-2.39-.22-3.06 2.91-.97L8.23 2.9l3.01.56L12 2zm-1.1 13.4l5.3-5.3-1.4-1.4-3.9 3.88-1.8-1.78-1.4 1.4 3.2 3.2z"/></svg>
+                </div>
+                <span class="post-time" data-i18n="post3Time">há 2 dias · Pós-treino</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="post-caption" data-i18n="post3Caption">
+            Voltei do treino suada e fui direto pro banho com o tripé ligado… deixei bem pertinho e com o áudio aberto 😮‍💨
+          </p>
+
+          <button class="locked-media" type="button" data-open-modal-key="modalTitle3">
+            <img src="./assets/hero-sabrina.jpg" alt="Prévia bloqueada" class="blurred-preview preview-3" />
+            <div class="locked-overlay">
+              <div class="lock-circle">🔒</div>
+              <span class="locked-meta" data-i18n="post3Meta">🎬 Vídeo no banho · 09:47 min</span>
+              <span class="locked-cta" data-i18n="unlockTap">Toque para desbloquear</span>
+            </div>
+          </button>
+
+          <div class="post-footer">
+            <span>❤️ 3.105</span>
+            <span data-i18n="post3Comments">💬 219 comentários</span>
+            <span class="footer-lock">🔒 VIP</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Como Funciona (Prova Real de Funcionamento) -->
+    <section class="how-it-works-section">
+      <div class="hiw-header">
+        <h3 data-i18n="hiwHeading">Como você recebe o acesso</h3>
+        <span class="hiw-badge" data-i18n="hiwBadge">✅ Automático 24h</span>
+      </div>
+      <div class="hiw-steps">
+        <div class="hiw-step">
+          <span class="hiw-num">1</span>
+          <div>
+            <strong data-i18n="hiw1Title">Escolha seu plano acima</strong>
+            <p data-i18n="hiw1Desc">Você vai direto pro nosso bot oficial verificado no Telegram.</p>
+          </div>
+        </div>
+        <div class="hiw-step">
+          <span class="hiw-num">2</span>
+          <div>
+            <strong data-i18n="hiw2Title">Pagamento rápido e discreto</strong>
+            <p data-i18n="hiw2Desc">PIX ou Cartão sem nada explícito na fatura do banco.</p>
+          </div>
+        </div>
+        <div class="hiw-step">
+          <span class="hiw-num">3</span>
+          <div>
+            <strong data-i18n="hiw3Title">Link VIP liberado na hora</strong>
+            <p data-i18n="hiw3Desc">Assim que aprova, o bot envia o acesso privado automaticamente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prova Social Discreta -->
+    <section class="social-proof-section">
+      <h3 data-i18n="proofHeading">Quem já entrou comenta</h3>
+      <div class="proof-cards">
+        <div class="proof-card">
+          <div class="proof-top">
+            <strong>@lucas_k · <em data-i18n="proofVerified">Assinante verificado</em></strong>
+            <span data-i18n="proof1Badge">VIP Vitalício</span>
+          </div>
+          <p data-i18n="proof1Text">"Melhor VIP que já entrei. Libera na hora no Telegram e ela mostra tudo de verdade, sem surpresa lá dentro."</p>
+        </div>
+        <div class="proof-card">
+          <div class="proof-top">
+            <strong>@mateo_rg · <em data-i18n="proofVerified">Assinante verificado</em></strong>
+            <span data-i18n="proof2Badge">Mensal VIP</span>
+          </div>
+          <p data-i18n="proof2Text">"Estás riquísima 🔥 vídeos completos de verdad y calidad brutal, valió cada centavo."</p>
+        </div>
+        <div class="proof-card">
+          <div class="proof-top">
+            <strong>@Alex_94 · <em data-i18n="proofVerified">Assinante verificado</em></strong>
+            <span data-i18n="proof3Badge">VIP Vitalício</span>
+          </div>
+          <p data-i18n="proof3Text">"Paguei e em 5 segundos o link já caiu no meu Telegram. Conteúdo absurdo, mostra tudo mesmo 😮‍💨"</p>
+        </div>
+        <div class="proof-card">
+          <div class="proof-top">
+            <strong>@Juarez_sp · <em data-i18n="proofVerified">Assinante verificado</em></strong>
+            <span data-i18n="proof4Badge">VIP Vitalício</span>
+          </div>
+          <p data-i18n="proof4Text">"Zero enrolação, os vídeos do pós-evento e do chuveiro já estão todos lá dentro liberados."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Rápido -->
+    <section class="faq-section">
+      <h3 data-i18n="faqHeading">Dúvidas rápidas</h3>
+      <details>
+        <summary data-i18n="faq1Q">Como recebo o acesso depois de pagar?</summary>
+        <p data-i18n="faq1A">Assim que você escolhe o plano, nosso bot oficial no Telegram gera o pagamento e envia o link exclusivo do canal VIP automaticamente em segundos.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq2Q">O nome aparece na fatura do cartão ou extrato?</summary>
+        <p data-i18n="faq2A">Não. A cobrança aparece de forma discreta como serviço digital, sem mencionar conteúdo adulto ou meu nome.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq3Q">Preciso pagar algo a mais depois de entrar?</summary>
+        <p data-i18n="faq3A">Não. Todo o acervo de 598 mídias já fica liberado no seu plano escolhido.</p>
+      </details>
+    </section>
+
+    <footer class="site-footer">
+      <p data-i18n="footerText">Conteúdo exclusivo para maiores de 18 anos (+18) · Sabrina Miranda</p>
+    </footer>
+  </main>
+
+  <!-- Sticky Bottom Bar Mobile-First -->
+  <div class="sticky-cta" id="sticky-cta">
+    <div class="sticky-info">
+      <strong data-i18n="stickyTitle">VIP Vitalício</strong>
+      <span data-i18n="stickySub">598 mídias · Acesso na hora</span>
+    </div>
+    <a href="#" data-bot-link="sticky" class="sticky-btn" data-i18n="stickyBtn">
+      🔓 Desbloquear VIP
+    </a>
+  </div>
+
+  <!-- Modal Bottom-Sheet ao clicar em post bloqueado -->
+  <div class="modal-backdrop" id="unlock-modal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" id="modal-close" aria-label="Fechar">✕</button>
+      <div class="modal-head">
+        <img src="./assets/hero-sabrina.jpg" alt="Sabrina" class="modal-avatar" />
+        <div>
+          <span class="modal-tag" data-i18n="modalTag">CONTEÚDO PRIVADO</span>
+          <h4 id="modal-title">Desbloqueie 598 mídias agora</h4>
+        </div>
+      </div>
+      <p class="modal-desc" data-i18n="modalDesc">
+        Esse conteúdo já está lá dentro do meu canal privado. Escolhe seu acesso abaixo que eu te mando o link na hora pelo Telegram:
+      </p>
+      <div class="modal-actions">
+        <a href="#" data-bot-link="modal_vitalicio" class="modal-btn-primary" id="modal-btn-vitalicio">
+          👑 Quero o Vitalício + Pack Bônus (R$ 27,98)
+        </a>
+        <a href="#" data-bot-link="modal_mensal" class="modal-btn-secondary" id="modal-btn-mensal">
+          🔥 Entrar no Mensal 30 dias (R$ 14,97)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Sales Toast Pop-up -->
+  <div class="live-toast" id="live-toast" aria-live="polite" hidden>
+    <div class="toast-avatar-dot">🔥</div>
+    <div class="toast-body">
+      <strong id="toast-title">Juarez acabou de assinar</strong>
+      <span id="toast-sub">VIP Vitalício + Pack Secreto · agora mesmo</span>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
